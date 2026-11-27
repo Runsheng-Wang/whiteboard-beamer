@@ -1,5 +1,7 @@
 # Whiteboard Beamer
 
+> **Simplicity is the ultimate sophistication.**
+
 A portable, single-file XeLaTeX Beamer template with Chinese support,
 Palatino-style text and mathematics, bold titles, and a white canvas.
 Includes an installable Codex skill and a compiled six-page example.
@@ -17,7 +19,8 @@ Includes an installable Codex skill and a compiled six-page example.
 
 `main.tex` 同时是可编辑模板与完整示例，包含封面、研究问题、数学公式、
 Assumption、Lemma、Proposition、Theorem 和 Proof，以及内部跳转和网页链接。
-其中的标题、姓名、单位均为待替换的示例字段。
+封面以 “Simplicity is the ultimate sophistication.” 为示例标题；
+制作自己的报告时，请替换标题、姓名和单位等示例字段。
 
 ## Style / 样式
 
