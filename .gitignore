@@ -1,0 +1,21 @@
+# Local files and TeX intermediates.
+.DS_Store
+build/
+*.aux
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.vrb
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.xdv
+*.bak
+*~
+.env
+.env.*
+
+# Obsolete styles are not part of the single-file template.
+whiteboard-beamer.sty

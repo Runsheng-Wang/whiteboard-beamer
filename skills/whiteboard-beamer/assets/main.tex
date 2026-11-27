@@ -1,0 +1,116 @@
+% !TeX program = xelatex
+% Standalone template with portable TeX fonts.
+\PassOptionsToPackage{no-math}{fontspec}
+\documentclass[noamssymb]{beamer}
+
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{newpxtext,newpxmath,booktabs,tcolorbox}
+\tcbuselibrary{skins}
+\usefonttheme{professionalfonts}
+\usefonttheme{serif}
+\usecolortheme{dove}
+\renewcommand{\CJKfamilydefault}{\CJKrmdefault}
+\setbeamertemplate{navigation symbols}{}
+\setbeamerfont{title}{series=\bfseries}
+\setbeamerfont{subtitle}{series=\mdseries}
+\setbeamerfont{frametitle}{series=\bfseries}
+\setbeamercolor{item projected}{fg=black,bg=white}
+\hypersetup{colorlinks=true,allcolors=blue}
+
+% Transparent blocks with black borders and gray shadows.
+\setbeamertemplate{block begin}{%
+  \begin{tcolorbox}[
+    enhanced jigsaw,sharp corners,
+    colframe=black,coltext=black,coltitle=black,
+    opacityback=0,opacitybacktitle=0,
+    boxrule=.4pt,titlerule=0pt,
+    drop shadow={black!30!white},
+    title={\insertblocktitle},
+    fonttitle=\usebeamerfont*{block title}]%
+  \usebeamerfont{block body}%
+}
+\setbeamertemplate{block end}{\end{tcolorbox}}
+\setbeamertemplate{block alerted begin}{\usebeamertemplate{block begin}}
+\setbeamertemplate{block alerted end}{\usebeamertemplate{block end}}
+\setbeamertemplate{block example begin}{\usebeamertemplate{block begin}}
+\setbeamertemplate{block example end}{\usebeamertemplate{block end}}
+
+% Shared theorem numbering.
+\setbeamertemplate{theorems}[numbered]
+\addtobeamertemplate{theorem begin}{}{\upshape}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{assumption}[theorem]{Assumption}
+\theoremstyle{plain}
+
+% Body frame numbers only.
+\setbeamertemplate{footline}{\hfill\usebeamerfont{page number in head/foot}\insertframenumber/\inserttotalframenumber\hfill\strut}
+
+% Talk details.
+\title{Title of the Presentation}
+\subtitle{}
+\author{Your Name / 作者姓名}
+\institute{Your Institution / 作者单位\\[1ex]Research Seminar / 学术研讨会\\Venue / 举办地点}
+\date{November 2026}
+
+\begin{document}
+
+\begin{frame}[plain,noframenumbering]
+  \titlepage
+\end{frame}
+
+\begin{frame}[t]{研究问题 / Research Question}
+  在这里写本页的研究问题。中文使用宋体风格字体，英文采用 Palatino 风格。
+  \begin{itemize}
+    \item 背景：说明问题产生的环境与适用范围。
+    \item 核心问题：用一句话说明希望解释的对象。
+    \item 方法：介绍模型、数据或证明思路。
+  \end{itemize}
+  链接示例：\hyperlink{notation}{数学公式}\quad\url{https://ctan.org/pkg/beamer}
+\end{frame}
+
+\begin{frame}[t,label=notation]{数学公式 / Mathematical Notation}
+  设 \(x\in\mathbb{R}^n\)，\(\alpha>0\)。
+  \[
+    f(x)=\sum_{i=1}^{n}\alpha_i x_i^2,
+    \qquad \frac{\partial f}{\partial x_i}=2\alpha_i x_i.
+  \]
+  \[
+    \int_0^1 t^{\alpha-1}\,\mathrm{d}t=\frac{1}{\alpha},
+    \qquad \mathbf{A}=\begin{pmatrix}a&b\\c&d\end{pmatrix}.
+  \]
+  \[
+    \mathcal{F}=\{S\subseteq\{1,\ldots,n\}:\lvert S\rvert\leq k\},
+    \qquad \mathbb{E}[X]=\mu.
+  \]
+\end{frame}
+
+\begin{frame}[t]{假设与引理 / Assumption and Lemma}
+  \begin{assumption}
+    设 \(a,b\in\mathbb{R}\)。
+  \end{assumption}
+  \begin{lemma}
+    \((a-b)^2\geq0\)。
+  \end{lemma}
+\end{frame}
+
+\begin{frame}[t]{命题与定理 / Proposition and Theorem}
+  \begin{proposition}
+    \(2ab\leq a^2+b^2\)。
+  \end{proposition}
+  \begin{theorem}[等号条件]
+    等号成立当且仅当 \(a=b\)。
+  \end{theorem}
+\end{frame}
+
+\begin{frame}[t]{证明 / Proof}
+  \begin{proof}
+    由 \((a-b)^2=a^2-2ab+b^2\geq0\)，整理得
+    \[
+      2ab\leq a^2+b^2.
+    \]
+    等号成立当且仅当 \(a-b=0\)，即 \(a=b\)。
+  \end{proof}
+\end{frame}
+
+\end{document}

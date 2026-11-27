@@ -1,0 +1,4 @@
+interface:
+  display_name: "Whiteboard Beamer"
+  short_description: "单文件白底 Beamer，粗体标题，默认尺寸字号，透明黑框灰色阴影、蓝色链接与跨平台字体"
+  default_prompt: "使用 $whiteboard-beamer 制作单文件白底幻灯片，沿用 Beamer 默认尺寸字号，自动加粗封面标题与帧标题；数学环境用透明黑框和灰色阴影，链接用蓝色，源码注释用简洁英文。"
