@@ -1,6 +1,6 @@
 ---
 name: whiteboard-beamer
-description: "Create or edit portable single-file XeLaTeX Beamer slides with default dimensions, bold titles, a white canvas, black text, transparent black-outline boxes with gray shadows, and blue links. Use for whiteboard-beamer, 纯白 Beamer, or this saved template; not for PowerPoint or unrelated presentation styles."
+description: "Create or edit portable single-file XeLaTeX Beamer slides with a 4:3 canvas, 10pt text, wider lists, bold titles, a white canvas, transparent black-outline boxes with gray shadows, and blue links. Use for whiteboard-beamer, 纯白 Beamer, or this saved template; not for PowerPoint or unrelated presentation styles."
 ---
 
 # Whiteboard Beamer
@@ -18,12 +18,18 @@ template master when making an ordinary new deck.
 
 ## Defaults
 
-- Use Beamer's default 4:3 canvas (128 x 96 mm), 11pt class size, margins,
-  title page and font sizes. Set `title` and `frametitle` to
+- Use Beamer's default 4:3 canvas (128 x 96 mm), a 10pt class size, and
+  7mm left/right text margins. Keep the native title page and font hierarchy.
+  Set `title` and `frametitle` to
   `series=\bfseries` with `\setbeamerfont`, without changing their sizes.
   Keep `subtitle` at `series=\mdseries` to avoid inherited boldness.
   Do not restore the former A5 geometry, 36bp
   margins, manual spacing, or long lists of color/font settings unless asked.
+- Use native list indents of `1.5em`, `1.25em`, and `1.25em` for levels 1-3;
+  set `\labelwidth` to `\leftmargini-\labelsep`. Keep Beamer's list and overlay
+  handling intact; do not replace it with `enumitem` or redefine `\item`.
+  Size tables and figures inside lists to the local `\linewidth`, not the
+  outer `\textwidth`. Split crowded frames rather than using blanket shrinking.
 - Use `dove` for black text on white and hide navigation symbols. Keep boxes
   transparent with thin black borders and light gray drop shadows outside.
   Load `tcolorbox`'s `skins` library and use `enhanced jigsaw`,

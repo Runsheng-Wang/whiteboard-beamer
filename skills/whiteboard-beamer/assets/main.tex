@@ -1,7 +1,7 @@
 % !TeX program = xelatex
 % Standalone template with portable TeX fonts.
 \PassOptionsToPackage{no-math}{fontspec}
-\documentclass[noamssymb]{beamer}
+\documentclass[10pt,noamssymb]{beamer}
 
 \usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
 \usepackage{newpxtext,newpxmath,booktabs,tcolorbox}
@@ -16,6 +16,13 @@
 \setbeamerfont{frametitle}{series=\bfseries}
 \setbeamercolor{item projected}{fg=black,bg=white}
 \hypersetup{colorlinks=true,allcolors=blue}
+
+% Wider text area and compact native lists.
+\setbeamersize{text margin left=7mm,text margin right=7mm}
+\setlength{\leftmargini}{1.5em}
+\setlength{\leftmarginii}{1.25em}
+\setlength{\leftmarginiii}{1.25em}
+\setlength{\labelwidth}{\dimexpr\leftmargini-\labelsep\relax}
 
 % Transparent blocks with black borders and gray shadows.
 \setbeamertemplate{block begin}{%
@@ -60,11 +67,15 @@
 \end{frame}
 
 \begin{frame}[t]{研究问题 / Research Question}
-  在这里写本页的研究问题。中文使用宋体风格字体，英文采用 Palatino 风格。
+  中文使用宋体风格，英文和数学采用 Palatino 风格。
   \begin{itemize}
     \item 背景：说明问题产生的环境与适用范围。
     \item 核心问题：用一句话说明希望解释的对象。
     \item 方法：介绍模型、数据或证明思路。
+      \begin{itemize}
+        \item 模型：说明关键假设、决策变量与均衡条件。
+        \item 验证：用公式、表格或数据呈现核心结论。
+      \end{itemize}
   \end{itemize}
   链接示例：\hyperlink{notation}{数学公式}\quad\url{https://ctan.org/pkg/beamer}
 \end{frame}

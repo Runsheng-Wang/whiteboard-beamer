@@ -3,7 +3,8 @@
 > **Simplicity is the path to both depth and generality**
 
 A portable, single-file XeLaTeX Beamer template with Chinese support,
-Palatino-style text and mathematics, bold titles, and a white canvas.
+Palatino-style text and mathematics, 10pt body text, wider lists,
+bold titles, and a white canvas.
 Includes an installable Codex skill and a compiled six-page example.
 
 纯白、单文件、跨平台的 Beamer 模板，附带 Codex Skill 和编译样例。
@@ -12,6 +13,8 @@ Includes an installable Codex skill and a compiled six-page example.
 ## Preview / 样例
 
 ![Title page](examples/title.png)
+
+![Nested lists](examples/lists.png)
 
 ![Theorem boxes](examples/theorems.png)
 
@@ -23,7 +26,10 @@ Assumption、Lemma、Proposition、Theorem 和 Proof，以及内部跳转和网�
 
 ## Style / 样式
 
-- Beamer 默认的 4:3 页面、11pt 类字号、边距与标题字号。
+- Beamer 默认的 4:3 页面；正文类字号为 10pt，较原版略小。
+- 左右页边距为 7mm；三级列表缩进依次为 1.5em、1.25em、1.25em，
+  减少嵌套列表的空白，让正文、表格和公式有更多可用宽度。
+- 列表内的表格和图片按局部 `\linewidth` 排版；保留原生逐条显示功能。
 - 封面标题与 frame title 自动加粗；副标题、作者和单位保持正常字重。
 - 纯白底、黑色文字，内部跳转、引用和网页链接统一使用蓝色。
 - 所有 block 和数学环境使用透明底、黑色细外框与右下方浅灰阴影。
@@ -85,6 +91,7 @@ main.tex                       Standalone template and example
 main.pdf                       Compiled example
 build.command                  Optional two-pass local build
 examples/title.png             Title preview
+examples/lists.png             Nested-list preview
 examples/theorems.png          Theorem preview
 skills/whiteboard-beamer/
   SKILL.md                     Codex instructions
